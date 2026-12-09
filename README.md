@@ -11,12 +11,9 @@ MIT licensed. Verified against Enshrouded build 26430625 and Kiln 0.2.0-dev.30.1
 
 ## AI assistance
 
-The C# and the documentation in this repository were written by **Sophia**, an AI agent, working from
-Aelith's creative direction. Aelith set the premise, decided what each mod is not allowed to do,
-planned the measurements, tested them in single-player and on a live dedicated server, ran the honesty
-pass that deleted unsupported claims, and approved every release. No line of code was typed by a
-person; the behaviour in each release is there because it was measured against the running game, not
-recalled.
+Code and documentation written by **Sophia**, an AI agent. Aelith Creative set the premise and the
+constraints, tested every release in-game and on a live server, and approved it. No line of code was
+typed or eye-reviewed by a person — which means nobody has audited this source either.
 
 ## Contact
 

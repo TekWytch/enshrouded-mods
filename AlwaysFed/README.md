@@ -6,28 +6,11 @@ number: the stack count in a bowl's visible slot.
 
 ## AI disclosure
 
-**This mod was drafted by an AI agent, not typed by a person.** The agent is Hermes Agent: a tool-using
-agent with real access to the compiler, to the game's files, to a live dedicated server and to that
-server's logs. This is AI-generated content, and this is the one place where that is stated plainly.
-
-The distinction that matters is not "an AI helped" — it is that the agent could **run experiments rather
-than recall**: every Enshrouded mechanic this mod depends on was measured against build 26430625 by
-reading results out of the game's own structures, not asserted from a model's memory of the game. That is
-also why it can be wrong in public and get fixed: the food-economy claims in an earlier draft were
-rewritten after in-game testing showed them false, and the correction is in the changelog.
-
-The human role was **creative direction, not code review** — worth stating that precisely, because
-"reviewed by a human" would be false here. Aelith Creative set the premise, decided what the mod is not
-allowed to do (never fill an empty bowl, never choose a food, never remove anything), planned the
-measurements, tested it in single-player and on a live dedicated server — 91 feeders refilled, 7 troughs
-in SP, zero failures — ran the honesty pass that deleted claims the mod could not support, and made every
-call about what it should refuse to do. **No line of the C# was typed by a person, and no line was
-reviewed by eye.**
-
-So the thing you actually want to know is answered plainly: nobody has audited this source. If that is
-your bar, the code is five files and it is right here — read it. If you would rather test the claims than
-the source, every number below is reproducible from the log lines shown, and every limitation is written
-as a limitation. Which model drafted which line is not reconstructible, so it is not claimed either.
+**Written by Sophia, an AI agent; no line of the C# was typed — or eye-reviewed — by a person.**
+Aelith Creative set the premise and the refusals (never fill an empty bowl, never choose a food, never
+remove anything), planned the measurements, tested it in single-player and on a live dedicated server,
+and approved the release. Every mechanic here was measured against build 26430625, not recalled.
+Nobody has audited this source: it is five files, and it is right here.
 
 ## What it does
 

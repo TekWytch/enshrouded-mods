@@ -1,0 +1,4 @@
+*.zip
+bin/
+obj/
+.DS_Store

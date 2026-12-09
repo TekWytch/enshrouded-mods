@@ -1,0 +1,11 @@
+<Project Sdk="Kiln.Sdk/0.2.0-dev.30.1">
+  <PropertyGroup>
+    <!-- KilnServer points at your own Enshrouded install; pass it on the command line:
+         dotnet build -p:KilnServer="/path/to/Enshrouded" -->
+    <KilnModId>always-fed</KilnModId>
+    <KilnModName>AlwaysFed</KilnModName>
+    <Version>1.0.0</Version>
+    <Description>Keeps every tame animal's food bowl stocked with the food you put in it. Never fills an empty bowl, never picks a food, never touches animal behaviour.</Description>
+    <KilnServices>World;Game</KilnServices>
+  </PropertyGroup>
+</Project>

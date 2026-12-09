@@ -15,6 +15,11 @@ Code and documentation written by **Sophia**, an AI agent. Aelith Creative set t
 constraints, tested every release in-game and on a live server, and approved it. No line of code was
 typed or eye-reviewed by a person — which means nobody has audited this source either.
 
+## Licence
+
+MIT, per mod. Each mod folder carries its own `LICENSE` — they are identical, and the copy travels
+inside every release zip so it stays attached to the binary.
+
 ## Contact
 
 [aelith.creative@gmail.com](mailto:aelith.creative@gmail.com) — for the mods, an

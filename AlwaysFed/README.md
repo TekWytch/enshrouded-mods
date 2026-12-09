@@ -200,6 +200,12 @@ Set `feeder_mode=probe`, reload the world so the census runs, then send `alwaysf
 - Two refill paths, both proven separately: animal consumption (199 → 200, 198 → 200 with nobody
   touching the bowl) and player unload to a near-empty stack (50 → 200, then 1 → 200).
 
+## Issues and pull requests
+
+Bugs and balance complaints belong in the [issue tracker](https://github.com/TekWytch/enshrouded-mods/issues) —
+attach the log lines; *Reporting a problem* above names them. Small pull requests are welcome, but state
+the Enshrouded and Kiln build you tested against, or there is nothing to merge it against.
+
 ## Building from source
 
 Requires the **Kiln mod SDK** (`Kiln.Sdk 0.2.0-dev.30.1`, the same version the release was built
